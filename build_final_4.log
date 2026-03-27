@@ -1,0 +1,47 @@
+
+> 3bcar@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.1 (Turbopack)
+- Environments: .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 4.7s
+  Skipping validation of types
+  Finished TypeScript config validation in 10ms ...
+  Collecting page data using 15 workers ...
+Prisma client not generated yet. Using mock client for build.
+Prisma client not generated yet. Using mock client for build.
+Prisma client not generated yet. Using mock client for build.
+Prisma client not generated yet. Using mock client for build.
+  Generating static pages using 15 workers (0/15) ...
+Prisma client not generated yet. Using mock client for build.
+  Generating static pages using 15 workers (3/15) 
+  Generating static pages using 15 workers (7/15) 
+  Generating static pages using 15 workers (11/15) 
+Γ£ô Generating static pages using 15 workers (15/15) in 603ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ Γùï /about
+Γö£ ╞Æ /api/auth/[...nextauth]
+Γö£ ╞Æ /api/credits/topup
+Γö£ ╞Æ /api/orders
+Γö£ ╞Æ /api/register
+Γö£ Γùï /catalog
+Γö£ Γùï /chip-tuning-info
+Γö£ Γùï /dashboard
+Γö£ Γùï /login
+Γö£ Γùï /pricing
+Γö£ Γùï /register
+Γöö Γùï /services
+
+
+╞Æ Proxy (Middleware)
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

@@ -1,26 +1,100 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-background: #0a0a0a;
+  --color-foreground: #ffffff;
+  --color-neon-red: #FF2D20;
+  --color-neon-blue: #00BFFF;
+  --color-neon-orange: #FF6B00;
+  --color-automotive-blue: #0B1120;
+  --color-racing-orange: #FF5722;
+  --color-tuner-gray: #F3F4F6;
+  
+  --font-orbitron: var(--font-orbitron);
+  --font-inter: var(--font-inter);
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --animate-glow-pulse: glow-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-fade-in: fade-in 0.5s ease-out forwards;
+  --animate-slide-up: slide-up 0.5s ease-out forwards;
+  --animate-scroll-indicator: scroll-indicator 2s infinite;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @keyframes glow-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.05); }
+  }
+  @keyframes fade-in {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slide-up {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scroll-indicator {
+    0% { transform: translateY(0); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(10px); opacity: 0; }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-orbitron tracking-wider uppercase;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+  }
+
+  .neon-glow-red {
+    box-shadow: 0 0 20px rgba(255, 45, 32, 0.4);
+  }
+
+  .neon-glow-blue {
+    box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  }
+
+  .neon-text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-racing-orange via-neon-red to-neon-blue;
+  }
+
+  .section-wipe {
+    position: relative;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
+
+/* Three.js Canvas Container */
+.canvas-container {
+  @apply fixed top-0 left-0 w-full h-full -z-10 pointer-events-none;
+}
+
+/* Samsung Style Sticky Text */
+.sticky-text {
+  @apply sticky top-1/2 -translate-y-1/2 text-center;
 }

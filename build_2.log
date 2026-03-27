@@ -1,0 +1,24 @@
+
+> 3bcar@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.1 (Turbopack)
+- Environments: .env
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 5.3s
+  Running TypeScript ...
+Failed to type check.
+
+./components/three/HeroCarScene.tsx:124:25
+Type error: Type '{ children: Element[]; disableNormalPass: true; }' is not assignable to type 'IntrinsicAttributes & EffectComposerProps & RefAttributes<EffectComposer>'.
+  Property 'disableNormalPass' does not exist on type 'IntrinsicAttributes & EffectComposerProps & RefAttributes<EffectComposer>'. Did you mean 'enableNormalPass'?
+
+  122 |         <Stars radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed=...
+  123 |
+> 124 |         <EffectComposer disableNormalPass>
+      |                         ^
+  125 |           <Bloom luminanceThreshold={0.5} mipmapBlur intensity={1.5} radius={0.4} />
+  126 |           <Noise opacity={0.05} />
+  127 |           <Vignette eskil={false} offset={0.1} darkness={1.1} />
+Next.js build worker exited with code: 1 and signal: null

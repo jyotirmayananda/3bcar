@@ -1,0 +1,191 @@
+
+> 3bcar@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.1 (Turbopack)
+- Environments: .env
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 8 errors:
+./app/login/page.tsx:6:1
+Export Chrome doesn't exist in target module
+  4 | import Link from "next/link";
+  5 | import GlowButton from "@/components/ui/GlowButton";
+> 6 | import { Mail, Lock, Github, Chrome } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | export default function LoginPage() {
+  9 |   return (
+
+The export Chrome was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import ChartColumnDecreasing?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/login/page.tsx [Client Component Browser]
+    ./app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/login/page.tsx [Client Component SSR]
+    ./app/login/page.tsx [Server Component]
+
+
+./app/login/page.tsx:6:1
+Export Chrome doesn't exist in target module
+  4 | import Link from "next/link";
+  5 | import GlowButton from "@/components/ui/GlowButton";
+> 6 | import { Mail, Lock, Github, Chrome } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | export default function LoginPage() {
+  9 |   return (
+
+The export Chrome was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import ChartColumnDecreasing?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/login/page.tsx [Client Component Browser]
+    ./app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/login/page.tsx [Client Component SSR]
+    ./app/login/page.tsx [Server Component]
+
+
+./components/ui/Footer.tsx:2:1
+Export Facebook doesn't exist in target module
+  1 | import Link from "next/link";
+> 2 | import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | const Footer = () => {
+  5 |   return (
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/ui/Footer.tsx
+    ./app/layout.tsx
+
+
+./app/login/page.tsx:6:1
+Export Github doesn't exist in target module
+  4 | import Link from "next/link";
+  5 | import GlowButton from "@/components/ui/GlowButton";
+> 6 | import { Mail, Lock, Github, Chrome } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | export default function LoginPage() {
+  9 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/login/page.tsx [Client Component Browser]
+    ./app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/login/page.tsx [Client Component SSR]
+    ./app/login/page.tsx [Server Component]
+
+
+./app/login/page.tsx:6:1
+Export Github doesn't exist in target module
+  4 | import Link from "next/link";
+  5 | import GlowButton from "@/components/ui/GlowButton";
+> 6 | import { Mail, Lock, Github, Chrome } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | export default function LoginPage() {
+  9 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/login/page.tsx [Client Component Browser]
+    ./app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/login/page.tsx [Client Component SSR]
+    ./app/login/page.tsx [Server Component]
+
+
+./components/ui/Footer.tsx:2:1
+Export Instagram doesn't exist in target module
+  1 | import Link from "next/link";
+> 2 | import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | const Footer = () => {
+  5 |   return (
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/ui/Footer.tsx
+    ./app/layout.tsx
+
+
+./components/ui/Footer.tsx:2:1
+Export Twitter doesn't exist in target module
+  1 | import Link from "next/link";
+> 2 | import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | const Footer = () => {
+  5 |   return (
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/ui/Footer.tsx
+    ./app/layout.tsx
+
+
+./components/ui/Footer.tsx:2:1
+Export Youtube doesn't exist in target module
+  1 | import Link from "next/link";
+> 2 | import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | const Footer = () => {
+  5 |   return (
+
+The export Youtube was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Route?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/ui/Footer.tsx
+    ./app/layout.tsx
+
+
+    at <unknown> (./app/login/page.tsx:6:1)
+    at <unknown> (./app/login/page.tsx:6:1)
+    at <unknown> (./components/ui/Footer.tsx:2:1)
+    at <unknown> (./app/login/page.tsx:6:1)
+    at <unknown> (./app/login/page.tsx:6:1)
+    at <unknown> (./components/ui/Footer.tsx:2:1)
+    at <unknown> (./components/ui/Footer.tsx:2:1)
+    at <unknown> (./components/ui/Footer.tsx:2:1)
